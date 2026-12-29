@@ -1,0 +1,29 @@
+[Unit]
+Description=Mystic Myopia print agent
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=mystic
+Group=mystic
+# lp: /dev/usb/lp0   plugdev: raw USB access
+SupplementaryGroups=lp plugdev
+EnvironmentFile=/etc/mystic-agent/agent.env
+ExecStart=/opt/mystic-agent/venv/bin/mystic-agent run
+Restart=always
+RestartSec=3
+StateDirectory=mystic-agent
+StateDirectoryMode=0700
+
+# Hardening. PrivateDevices must stay OFF: the agent needs the printer's device node.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target

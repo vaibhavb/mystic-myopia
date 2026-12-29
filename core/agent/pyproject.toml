@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mystic-agent"
+version = "0.1.0"
+description = "Raspberry Pi print agent for Mystic Myopia (polls Cloudflare, prints ESC/POS receipts)"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28", "Pillow>=9.5", "cairosvg>=2.7"]
+
+[project.optional-dependencies]
+usb = ["pyusb>=1.2"]
+dev = ["pytest>=7", "pyusb>=1.2"]
+
+[project.scripts]
+mystic-agent = "mystic_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mystic_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

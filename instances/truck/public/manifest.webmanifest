@@ -1,0 +1,13 @@
+{
+  "name": "Mystic Myopia",
+  "short_name": "Mystic",
+  "description": "Receipt and experience manager. All experiences are final.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2a1226",
+  "theme_color": "#2a1226",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

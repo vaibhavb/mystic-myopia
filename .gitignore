@@ -1,0 +1,12 @@
+node_modules/
+build/
+.wrangler/
+.dev.vars
+*.env
+!config.sample.env
+!**/dev.vars.example
+agent/.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store

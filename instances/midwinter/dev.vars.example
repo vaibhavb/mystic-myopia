@@ -1,0 +1,3 @@
+# Copy to instances/midwinter/.dev.vars (git-ignored). Used by `make local-dev INSTANCE=midwinter`.
+EVENT_PIN=change-me
+SESSION_SECRET=a-long-random-string
