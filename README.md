@@ -38,3 +38,7 @@ Secrets: the Pi device token (`agent/prod-device.env`), `.dev.vars`, and Worker 
 ## Status
 
 The shared code is deduplicated. Group sizes, login, Lights versus the projector check and the seed are still separate files per instance, not runtime flags. Folding them into flags is the next step.
+
+## License
+
+MIT. See `LICENSE`. The fonts in `core/public/fonts` (Rye, Special Elite) keep their own open licenses.
