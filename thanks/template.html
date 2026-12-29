@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="Mystic Myopia has retired. Read the story or browse the code.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Rye;src:url(/Rye-Regular.ttf);font-display:swap}
+@font-face{font-family:"Special Elite";src:url(/SpecialElite-Regular.ttf);font-display:swap}
+:root{--bg:#150608;--red:#c81f2b;--red2:#e0414c;--cream:#fff6f3;--dim:#dcc9c6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 50% 0%,#321015 0,var(--bg) 62%);color:var(--cream);
+ font:19px/1.5 "Special Elite",Georgia,serif;display:grid;place-items:center;padding:28px 18px}
+main{max-width:640px;width:100%;text-align:center}
+svg.eye{width:min(340px,80vw);height:auto;margin:0 auto 6px;display:block}
+.kicker{color:var(--red2);letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+h1{font:400 clamp(44px,12vw,78px)/1 Rye,Georgia,serif;margin:10px 0 18px;color:var(--cream);text-shadow:0 0 28px rgba(200,31,43,.55)}
+p{margin:0 0 18px;color:var(--dim)}
+.facts{display:flex;justify-content:center;gap:28px;margin:26px 0;flex-wrap:wrap}
+.facts b{display:block;font:400 40px/1 Rye,serif;color:var(--cream)}
+.facts span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--red2)}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:30px 0 10px}
+a.btn{display:inline-block;padding:13px 20px;border:2px solid var(--red);color:var(--cream);text-decoration:none;
+ font-size:16px;letter-spacing:.06em;text-transform:uppercase;border-radius:4px}
+a.btn.primary{background:var(--red)}
+a.btn:hover,a.btn:focus-visible{background:var(--red2);border-color:var(--red2);outline:none}
+footer{margin-top:34px;font-size:13px;color:#a98f8c;letter-spacing:.08em;text-transform:uppercase}
+@media (prefers-reduced-motion:no-preference){.pupil{animation:look 7s ease-in-out infinite}}
+@keyframes look{0%,100%{transform:translateX(0)}30%{transform:translateX(7px)}65%{transform:translateX(-7px)}}
+</style>
+</head>
+<body>
+<main>
+<svg class="eye" viewBox="0 0 340 170" role="img" aria-label="A red eye">
+ <g fill="none" stroke="#c81f2b" stroke-width="3" stroke-linecap="round">
+  <path d="M20 85 Q170 -20 320 85 Q170 190 20 85Z"/>
+  <path d="M60 85 Q170 10 280 85" stroke-width="1.5" opacity=".6"/>
+  <circle cx="170" cy="85" r="46"/>
+  <g stroke-width="2" opacity=".75">
+   <path d="M170 20v-14M120 32l-8-11M220 32l8-11M72 58L58 50M268 58l14-8"/>
+  </g>
+ </g>
+ <g class="pupil"><circle cx="170" cy="85" r="22" fill="#c81f2b"/><circle cx="162" cy="77" r="6" fill="#fff6f3" opacity=".85"/></g>
+</svg>
+<div class="kicker">{{kicker}}</div>
+<h1>{{headline}}</h1>
+<p>{{lead}}</p>
+{{facts}}
+<p>{{thanks}}</p>
+<div class="links">
+ <a class="btn primary" href="{{story}}">Read the story</a>
+ <a class="btn" href="https://github.com/vaibhavb/mystic-myopia">The code</a>
+ <a class="btn" href="https://github.com/vaibhavb/projmap">The projection mapper</a>
+</div>
+<footer>All experiences are final.</footer>
+</main>
+</body>
+</html>

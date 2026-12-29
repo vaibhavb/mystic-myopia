@@ -21,6 +21,10 @@ make check-all                      # typecheck + tests for every instance
 
 Each instance has its own `wrangler.jsonc` (Worker name, D1 database, R2 bucket, domain). `make cf-prod` creates the D1 database and R2 bucket named there if they are missing, so set your own names and domain first. The `database_id` is a placeholder that the script fills in.
 
+## Thank-you pages
+
+Both retired sites now serve a static thank-you page (`thanks/`). `node scripts/thanks.mjs <midwinter|truck>` builds `build/thanks-<id>/`; add `--deploy` to publish it over the Worker of the same name. To run an instance again, `make cf-prod INSTANCE=<name>` recreates its D1 database and R2 bucket and deploys the app over the page.
+
 ## Layout
 
 - `core/` files that are identical in every instance: the Worker, the React app shell, the Pi agent, migrations, scripts.
